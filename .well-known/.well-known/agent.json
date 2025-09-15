@@ -1,0 +1,6 @@
+{
+  "id": "did:example:dawaki01",
+  "name": "Dawaki01Agent",
+  "endpoint": "https://dawaki01.github.io/agent",
+  "description": "My first agent hosted on GitHub Pages"
+}
